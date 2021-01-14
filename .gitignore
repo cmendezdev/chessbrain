@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+chessbrain
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# NNUE network files (binary blobs)
+*.nnue
+
+# Test artifacts
+Testing/
+CTestTestfile.cmake
+DartConfiguration.tcl
