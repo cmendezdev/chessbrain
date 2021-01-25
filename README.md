@@ -121,4 +121,3 @@ I got tired of treating chess engines as black boxes. I wanted to understand eve
 ## License
 
 MIT - see [LICENSE](LICENSE)
-
