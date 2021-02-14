@@ -61,4 +61,3 @@ add_executable(test_evaluate
 target_include_directories(test_evaluate PRIVATE src)
 target_compile_definitions(test_evaluate PRIVATE TESTING)
 add_test(NAME EvaluateTest COMMAND test_evaluate)
-
