@@ -328,3 +328,4 @@ void MoveGenerator::generate_legal(const Board& board, std::vector<Move>& moves)
 }
 
 } // namespace chessbrain
+
