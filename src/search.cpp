@@ -360,3 +360,4 @@ Move SearchEngine::search(const Board& board, SearchContext& ctx) {
 }
 
 } // namespace chessbrain
+
