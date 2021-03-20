@@ -753,3 +753,4 @@ Move str_to_move(const std::string& s) {
 }
 
 } // namespace chessbrain
+
