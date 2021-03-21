@@ -518,3 +518,4 @@ int Evaluator::eval_mobility(const Board& board, Color us) const {
 }
 
 } // namespace chessbrain
+
