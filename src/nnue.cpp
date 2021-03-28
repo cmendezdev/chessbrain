@@ -206,3 +206,4 @@ int NNUE::evaluate(const Board& board) {
 }
 
 } // namespace chessbrain
+
