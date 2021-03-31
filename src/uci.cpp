@@ -288,3 +288,4 @@ void UCIHandler::wait_for_search() {
 }
 
 } // namespace chessbrain
+
