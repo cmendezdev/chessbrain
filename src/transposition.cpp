@@ -69,3 +69,4 @@ void TranspositionTable::age() {
 }
 
 } // namespace chessbrain
+
